@@ -2,7 +2,8 @@
 
 ## Read this first
 
-- Don't use SQLite if you can. Please, just don't. It is supported, but not recommended. I'm not responsible if you lose any data, including collected stats. You're going to experience HUGE performance issues while using SQLite (ex. once while testing SQLite support I had to wait around 7 seconds for a response). 
+- SQLite is NOT supported anymore. 
+- MySQL (not MariaDB, MySQL) might work, but it's not officially supported; just use MariaDB if you can.
 - Docker is recommended. No, this app isn't hard to update or anything like that, but it makes the process even easier if you have something like watchtower running already.
 - All Spring Boot apps can be set up without application.yml. You can use application.properties, or environment variables, but application.yml is the only documented way as (I think) it's also the easiest to understand.
 
